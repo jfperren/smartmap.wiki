@@ -12,8 +12,7 @@ The different users of the app communicate with each other through a server. Com
 [Silex](http://silex.sensiolabs.org/) is a lightweigh PHP framework based on Symfony 2's components. It allows to declare routes for the app matching to functions. These functions are typically regrouped by functionnality in separate classes called controllers. These controllers depend on other classes to manipulate the app data, repositories for the database in our case. The instances of these classes are provided to the controller at construction, according to the dependency injection pattern.  
 The controllers and repositories are abstracted by interfaces, allowing to easily switch between different implementations, for example to manage authentication (currently we are using facebook but it is easy to change).  
 This architecture leads to code that is loosely coupled and easy to maintain and unit test by mocking dependencies.
-### Access page
-For a simple demo of server interactions, [here](http://girod.ddns.net/postServer.html) is a simple html page to send requests to the server from the web browser.
+
 ### Running server unit tests
 In order to run the tests you must install the dependencies of the project with composer (the package manager for php) by running  
 `composer install`  
